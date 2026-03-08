@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A special interactive Women's Day greeting for Harshitha.">
+    <title>For Harshitha ✨</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="punish-modal">
+        <div style="text-align: center;">
+            <div class="hit-emoji">🥊</div>
+            <div class="telugu-text">Malla Choose chey Bot dana</div>
+            <button onclick="hidePunishment()" class="btn btn-outline" style="color: white; border-color: #555;">Okay, sorry...</button>
+        </div>
+    </div>
+
+    <div class="container">
+        
+        <div id="screen1" class="screen active">
+            <div class="rule-box">
+                <h2>Before we proceed, one strict rule:</h2>
+                <div class="big-rule">"Dont call me Anna" 😤</div>
+                <div class="btn-group">
+                    <button onclick="acceptRule()" class="btn btn-primary">ok</button>
+                    <button onclick="showPunishment()" class="btn btn-outline">not ok</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="screen2" class="screen">
+            <h1 id="stage-title">Let's Celebrate ✨</h1>
+            <p id="stage-sub">It's a bit dark in here...</p>
+            
+            <div class="stage-area">
+                <div id="decor-1" class="hidden sparkle">✨ 🌷 ✨</div>
+                <div id="decor-2" class="hidden aesthetic-decor">🕊️ 🤍 🕊️</div>
+            </div>
+
+            <button id="stage-btn" onclick="advanceStage()" class="btn btn-primary">Turn On The Lights</button>
+        </div>
+
+        <div id="screen3" class="screen">
+            <div class="letter-box">
+                <h1 style="font-size: 22px; margin-top: 0;">Dear Harshitha,</h1>
+                <p>Wishing you the happiest Women's Day! Keep shining, keep being your elegant self, and never let anything dim your spark.</p>
+                <p>Enjoy your special day to the fullest. ✨</p>
+            </div>
+
+            <button id="celebrateBtn" class="btn">Celebrate! 🌸🦋</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
